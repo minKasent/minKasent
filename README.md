@@ -27,8 +27,8 @@
 ### 🏅 Verified Badges & Recognitions
 
 <div align="center">
-  <a href="https://holopin.io/@minKasent" target="_blank">
-    <img src="https://holopin.me/minKasent" alt="@minKasent's Holopin Board" width="100%" />
+  <a href="https://holopin.io/@minkasent" target="_blank">
+    <img src="./assets/holopin-board.png" alt="@minkasent's Holopin Board" width="100%" />
   </a>
   <br /><br />
   <a href="https://www.credly.com/badges/b3a775a1-253c-4223-a952-5dcf58610719" target="_blank">
