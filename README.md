@@ -2,10 +2,6 @@
 
 # Hey, I'm Dang Khoa 👋
 
-<a href="https://github.com/minKasent">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=61AFEF&center=true&vCenter=true&width=520&lines=Fullstack+%26+Mobile+Engineer;Java+%7C+Spring+Boot+Microservices;Dart+%7C+Flutter+Architect;Clean+Architecture+%26+High+Performance" alt="Typing SVG" />
-</a>
-
 <p align="center">
   <a href="https://github.com/minKasent"><img src="https://img.shields.io/github/followers/minKasent?label=Followers&style=flat-square&color=61afef&logo=github" alt="Followers" /></a>
   <a href="https://github.com/minKasent"><img src="https://img.shields.io/github/stars/minKasent?label=Total%20Stars&style=flat-square&color=e5c07b&logo=apachespark" alt="Stars" /></a>
